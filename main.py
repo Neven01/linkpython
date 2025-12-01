@@ -1,0 +1,1 @@
+print ("im all blessed the fuck up")
